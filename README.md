@@ -1,11 +1,10 @@
 # Hi, I'm Jonathan 👋
 
 I'm a Mechanical Engineering student at **Cal Poly San Luis Obispo**, concentrating in **Mechatronics** (graduating May 2027).
-I'm interested in robotics, embedded systems, and automation, especially projects where I design the hardware and the code that runs it.
+I'm passionate about robotics, especially embedded programming, controls, and mechanical design.
 
-- 🤖 Currently building a **250 lb BattleBots combat robot** for my senior project
-- 🧭 Programmed a microcontroller in MicroPython for an **autonomous Romi robot**
-- 🔧 Interested in **robotics, embedded systems, system automation, and hardware design**
-- 💻 Work with **Python / MicroPython, MATLAB, and CAD (SolidWorks)**
-- 🎯 Looking for **full-time mechanical / mechatronics engineering roles** starting June 2027
+- 🧭 Programmed an **autonomous differential-drive robot** that completes a full obstacle course from one button press
+- 🤖 Redesigning the electrical system and weapon of a **250 lb combat robot** for my senior project
+- 💻 **MicroPython, MATLAB/Simulink, SolidWorks, STM32 microcontrollers**
+- 🎯 Looking for full-time roles in **robotics, mechatronics, and mechanical design**
 
